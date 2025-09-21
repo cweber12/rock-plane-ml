@@ -1,0 +1,14 @@
+seed: 42
+img_size: [512, 512]
+batch: 4
+epochs: 40
+lr: 1.0e-4
+weights: {mask: 1.0, normal: 1.0, smooth: 0.1}
+paths:
+train_images: data/train/images
+train_masks: data/train/masks
+train_normals: data/normals/train # optional, can be empty
+val_images: data/val/images
+val_masks: data/val/masks
+val_normals: data/normals/val # optional
+out_dir: runs/exp1
